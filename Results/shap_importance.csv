@@ -1,0 +1,221 @@
+task,model,view,feature,mean_abs_shap
+reg,xgboost,all,longitude,18081.5117
+reg,xgboost,all,latitude,18677.543
+reg,xgboost,all,housing_median_age,3987.1475
+reg,xgboost,all,total_rooms,1839.9912
+reg,xgboost,all,total_bedrooms,1594.6628
+reg,xgboost,all,population,1409.8485
+reg,xgboost,all,households,1219.4681
+reg,xgboost,all,median_income,29722.9473
+reg,xgboost,all,rooms_per_household,9856.0586
+reg,xgboost,all,bedrooms_per_room,6248.3315
+reg,xgboost,all,population_per_household,19116.0781
+reg,xgboost,all,dist_la_km,8812.4717
+reg,xgboost,all,dist_sf_km,6093.23
+reg,xgboost,all,dist_sd_km,2529.842
+reg,xgboost,all,dist_sj_km,6157.4116
+reg,xgboost,all,dist_sac_km,8686.9404
+reg,xgboost,all,dist_nearest_city_km,9656.1514
+reg,xgboost,all,ocean_proximity_under 1H OCEAN,536.6684
+reg,xgboost,all,ocean_proximity_INLAND,23036.5391
+reg,xgboost,all,ocean_proximity_ISLAND,0.7445
+reg,xgboost,all,ocean_proximity_NEAR BAY,339.1698
+reg,xgboost,all,ocean_proximity_NEAR OCEAN,2451.0674
+reg,rf,all,longitude,9273.2887
+reg,rf,all,latitude,7535.1996
+reg,rf,all,housing_median_age,2699.1368
+reg,rf,all,total_rooms,1129.2281
+reg,rf,all,total_bedrooms,763.4139
+reg,rf,all,population,643.198
+reg,rf,all,households,560.6144
+reg,rf,all,median_income,29808.2501
+reg,rf,all,rooms_per_household,7380.9549
+reg,rf,all,bedrooms_per_room,7757.6534
+reg,rf,all,population_per_household,17169.332
+reg,rf,all,dist_la_km,5382.9125
+reg,rf,all,dist_sf_km,4982.3401
+reg,rf,all,dist_sd_km,3520.9484
+reg,rf,all,dist_sj_km,5700.4457
+reg,rf,all,dist_sac_km,6015.7695
+reg,rf,all,dist_nearest_city_km,10528.306
+reg,rf,all,ocean_proximity_under 1H OCEAN,2145.4804
+reg,rf,all,ocean_proximity_INLAND,23468.966
+reg,rf,all,ocean_proximity_ISLAND,1.4416
+reg,rf,all,ocean_proximity_NEAR BAY,159.6049
+reg,rf,all,ocean_proximity_NEAR OCEAN,1622.7972
+clf,xgboost,low,longitude,0.3551
+clf,xgboost,low,latitude,0.3231
+clf,xgboost,low,housing_median_age,0.1241
+clf,xgboost,low,total_rooms,0.1247
+clf,xgboost,low,total_bedrooms,0.0509
+clf,xgboost,low,population,0.0736
+clf,xgboost,low,households,0.0433
+clf,xgboost,low,median_income,1.0323
+clf,xgboost,low,rooms_per_household,0.2052
+clf,xgboost,low,bedrooms_per_room,0.1927
+clf,xgboost,low,population_per_household,0.3773
+clf,xgboost,low,dist_la_km,0.4856
+clf,xgboost,low,dist_sf_km,0.0733
+clf,xgboost,low,dist_sd_km,0.0616
+clf,xgboost,low,dist_sj_km,0.3022
+clf,xgboost,low,dist_sac_km,0.1618
+clf,xgboost,low,dist_nearest_city_km,0.2853
+clf,xgboost,low,ocean_proximity_under 1H OCEAN,0.0183
+clf,xgboost,low,ocean_proximity_INLAND,0.6968
+clf,xgboost,low,ocean_proximity_ISLAND,0.0
+clf,xgboost,low,ocean_proximity_NEAR BAY,0.0005
+clf,xgboost,low,ocean_proximity_NEAR OCEAN,0.0522
+clf,xgboost,medium,longitude,0.2867
+clf,xgboost,medium,latitude,0.1371
+clf,xgboost,medium,housing_median_age,0.0753
+clf,xgboost,medium,total_rooms,0.056
+clf,xgboost,medium,total_bedrooms,0.046
+clf,xgboost,medium,population,0.0418
+clf,xgboost,medium,households,0.0533
+clf,xgboost,medium,median_income,0.3288
+clf,xgboost,medium,rooms_per_household,0.1125
+clf,xgboost,medium,bedrooms_per_room,0.0724
+clf,xgboost,medium,population_per_household,0.0901
+clf,xgboost,medium,dist_la_km,0.084
+clf,xgboost,medium,dist_sf_km,0.056
+clf,xgboost,medium,dist_sd_km,0.0511
+clf,xgboost,medium,dist_sj_km,0.0694
+clf,xgboost,medium,dist_sac_km,0.1309
+clf,xgboost,medium,dist_nearest_city_km,0.2448
+clf,xgboost,medium,ocean_proximity_under 1H OCEAN,0.0965
+clf,xgboost,medium,ocean_proximity_INLAND,0.0616
+clf,xgboost,medium,ocean_proximity_ISLAND,0.0
+clf,xgboost,medium,ocean_proximity_NEAR BAY,0.0025
+clf,xgboost,medium,ocean_proximity_NEAR OCEAN,0.0101
+clf,xgboost,high,longitude,0.533
+clf,xgboost,high,latitude,0.5278
+clf,xgboost,high,housing_median_age,0.148
+clf,xgboost,high,total_rooms,0.0909
+clf,xgboost,high,total_bedrooms,0.0438
+clf,xgboost,high,population,0.0632
+clf,xgboost,high,households,0.0552
+clf,xgboost,high,median_income,0.7513
+clf,xgboost,high,rooms_per_household,0.3259
+clf,xgboost,high,bedrooms_per_room,0.1517
+clf,xgboost,high,population_per_household,0.559
+clf,xgboost,high,dist_la_km,0.1875
+clf,xgboost,high,dist_sf_km,0.1238
+clf,xgboost,high,dist_sd_km,0.0645
+clf,xgboost,high,dist_sj_km,0.198
+clf,xgboost,high,dist_sac_km,0.2831
+clf,xgboost,high,dist_nearest_city_km,0.2309
+clf,xgboost,high,ocean_proximity_under 1H OCEAN,0.0087
+clf,xgboost,high,ocean_proximity_INLAND,0.4263
+clf,xgboost,high,ocean_proximity_ISLAND,0.0
+clf,xgboost,high,ocean_proximity_NEAR BAY,0.0008
+clf,xgboost,high,ocean_proximity_NEAR OCEAN,0.0362
+clf,xgboost,all,longitude,0.3916
+clf,xgboost,all,latitude,0.3293
+clf,xgboost,all,housing_median_age,0.1158
+clf,xgboost,all,total_rooms,0.0906
+clf,xgboost,all,total_bedrooms,0.0469
+clf,xgboost,all,population,0.0595
+clf,xgboost,all,households,0.0506
+clf,xgboost,all,median_income,0.7041
+clf,xgboost,all,rooms_per_household,0.2145
+clf,xgboost,all,bedrooms_per_room,0.1389
+clf,xgboost,all,population_per_household,0.3421
+clf,xgboost,all,dist_la_km,0.2524
+clf,xgboost,all,dist_sf_km,0.0844
+clf,xgboost,all,dist_sd_km,0.0591
+clf,xgboost,all,dist_sj_km,0.1899
+clf,xgboost,all,dist_sac_km,0.1919
+clf,xgboost,all,dist_nearest_city_km,0.2537
+clf,xgboost,all,ocean_proximity_under 1H OCEAN,0.0412
+clf,xgboost,all,ocean_proximity_INLAND,0.3949
+clf,xgboost,all,ocean_proximity_ISLAND,0.0
+clf,xgboost,all,ocean_proximity_NEAR BAY,0.0012
+clf,xgboost,all,ocean_proximity_NEAR OCEAN,0.0329
+clf,rf,low,longitude,0.019
+clf,rf,low,latitude,0.018
+clf,rf,low,housing_median_age,0.0044
+clf,rf,low,total_rooms,0.0037
+clf,rf,low,total_bedrooms,0.0027
+clf,rf,low,population,0.0021
+clf,rf,low,households,0.0027
+clf,rf,low,median_income,0.0924
+clf,rf,low,rooms_per_household,0.0193
+clf,rf,low,bedrooms_per_room,0.0232
+clf,rf,low,population_per_household,0.0289
+clf,rf,low,dist_la_km,0.0264
+clf,rf,low,dist_sf_km,0.0149
+clf,rf,low,dist_sd_km,0.0118
+clf,rf,low,dist_sj_km,0.0207
+clf,rf,low,dist_sac_km,0.0182
+clf,rf,low,dist_nearest_city_km,0.0476
+clf,rf,low,ocean_proximity_under 1H OCEAN,0.0231
+clf,rf,low,ocean_proximity_INLAND,0.1124
+clf,rf,low,ocean_proximity_ISLAND,0.0
+clf,rf,low,ocean_proximity_NEAR BAY,0.0004
+clf,rf,low,ocean_proximity_NEAR OCEAN,0.0046
+clf,rf,medium,longitude,0.0341
+clf,rf,medium,latitude,0.0138
+clf,rf,medium,housing_median_age,0.0099
+clf,rf,medium,total_rooms,0.0037
+clf,rf,medium,total_bedrooms,0.003
+clf,rf,medium,population,0.0033
+clf,rf,medium,households,0.0027
+clf,rf,medium,median_income,0.0675
+clf,rf,medium,rooms_per_household,0.0177
+clf,rf,medium,bedrooms_per_room,0.0152
+clf,rf,medium,population_per_household,0.0353
+clf,rf,medium,dist_la_km,0.0165
+clf,rf,medium,dist_sf_km,0.0179
+clf,rf,medium,dist_sd_km,0.0143
+clf,rf,medium,dist_sj_km,0.0173
+clf,rf,medium,dist_sac_km,0.0192
+clf,rf,medium,dist_nearest_city_km,0.0293
+clf,rf,medium,ocean_proximity_under 1H OCEAN,0.0153
+clf,rf,medium,ocean_proximity_INLAND,0.041
+clf,rf,medium,ocean_proximity_ISLAND,0.0
+clf,rf,medium,ocean_proximity_NEAR BAY,0.0007
+clf,rf,medium,ocean_proximity_NEAR OCEAN,0.0024
+clf,rf,high,longitude,0.039
+clf,rf,high,latitude,0.0212
+clf,rf,high,housing_median_age,0.0076
+clf,rf,high,total_rooms,0.0046
+clf,rf,high,total_bedrooms,0.0026
+clf,rf,high,population,0.0029
+clf,rf,high,households,0.002
+clf,rf,high,median_income,0.109
+clf,rf,high,rooms_per_household,0.0295
+clf,rf,high,bedrooms_per_room,0.0296
+clf,rf,high,population_per_household,0.0599
+clf,rf,high,dist_la_km,0.0149
+clf,rf,high,dist_sf_km,0.0204
+clf,rf,high,dist_sd_km,0.013
+clf,rf,high,dist_sj_km,0.0268
+clf,rf,high,dist_sac_km,0.0261
+clf,rf,high,dist_nearest_city_km,0.0258
+clf,rf,high,ocean_proximity_under 1H OCEAN,0.0115
+clf,rf,high,ocean_proximity_INLAND,0.0829
+clf,rf,high,ocean_proximity_ISLAND,0.0
+clf,rf,high,ocean_proximity_NEAR BAY,0.0008
+clf,rf,high,ocean_proximity_NEAR OCEAN,0.0063
+clf,rf,all,longitude,0.0307
+clf,rf,all,latitude,0.0177
+clf,rf,all,housing_median_age,0.0073
+clf,rf,all,total_rooms,0.004
+clf,rf,all,total_bedrooms,0.0027
+clf,rf,all,population,0.0028
+clf,rf,all,households,0.0024
+clf,rf,all,median_income,0.0896
+clf,rf,all,rooms_per_household,0.0222
+clf,rf,all,bedrooms_per_room,0.0227
+clf,rf,all,population_per_household,0.0414
+clf,rf,all,dist_la_km,0.0193
+clf,rf,all,dist_sf_km,0.0177
+clf,rf,all,dist_sd_km,0.013
+clf,rf,all,dist_sj_km,0.0216
+clf,rf,all,dist_sac_km,0.0212
+clf,rf,all,dist_nearest_city_km,0.0342
+clf,rf,all,ocean_proximity_under 1H OCEAN,0.0166
+clf,rf,all,ocean_proximity_INLAND,0.0788
+clf,rf,all,ocean_proximity_ISLAND,0.0
+clf,rf,all,ocean_proximity_NEAR BAY,0.0007
+clf,rf,all,ocean_proximity_NEAR OCEAN,0.0044
