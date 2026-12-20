@@ -1,0 +1,37 @@
+{
+  "selected_by": "highest CV macro F1 on train (tuned models)",
+  "best_model": "AdaBoost",
+  "best_file": "clf_adaboost.joblib",
+  "random_state": 42,
+  "models": {
+    "LogisticRegression": {
+      "file": "clf_logreg.joblib",
+      "params": {
+        "C": 0.9846738873614566
+      },
+      "cv_f1_macro": 0.7371372673338271,
+      "test_f1_macro": 0.7308151111178686
+    },
+    "DecisionTree": {
+      "file": "clf_decision_tree.joblib",
+      "params": {
+        "ccp_alpha": 0.00020914981329035593,
+        "criterion": "gini",
+        "max_depth": 14,
+        "min_samples_leaf": 8
+      },
+      "cv_f1_macro": 0.7639349646882746,
+      "test_f1_macro": 0.7728715411597523
+    },
+    "AdaBoost": {
+      "file": "clf_adaboost.joblib",
+      "params": {
+        "estimator": "DecisionTreeClassifier(max_depth=4, random_state=42)",
+        "learning_rate": 0.6252287916406215,
+        "n_estimators": 71
+      },
+      "cv_f1_macro": 0.7808852098256647,
+      "test_f1_macro": 0.7796586760388725
+    }
+  }
+}
