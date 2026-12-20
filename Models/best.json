@@ -1,0 +1,14 @@
+{
+  "reg": {
+    "model": "xgboost",
+    "file": "models/reg_xgboost.joblib",
+    "metric": "cv_rmse",
+    "value": 43740.9644
+  },
+  "clf": {
+    "model": "rf",
+    "file": "models/clf_rf.joblib",
+    "metric": "cv_f1_macro",
+    "value": 0.8371
+  }
+}
