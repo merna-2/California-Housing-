@@ -195,9 +195,33 @@ def _clustering_tab():
     st.caption("Hierarchical clustering cannot assign new records, so only K-Means++ is used for prediction in the app.")
 
 
+def _robustness_tab():
+    """Bonus: final saved models evaluated on a perturbed test split (src/robustness_final.py, no retraining)."""
+    df = result_file("robustness_final.csv")
+    if df is None:
+        st.warning("results/robustness_final.csv was not found. Run: python -m src.robustness_final")
+        return
+    st.markdown("The final models from `best.json` were trained on clean data and scored on a **perturbed test split** "
+                "at three severity levels (0 = clean reference). Missing: share of values blanked in every numeric column. "
+                "Noise: Gaussian noise as a share of each column's standard deviation. Extreme: severity/10 of the rows "
+                "get `median_income` multiplied by 5.")
+    names = {"missing": "Missing values", "noise": "Gaussian noise", "extreme": "Extreme values"}
+    df = df.assign(Perturbation=df["perturbation"].map(names))
+    c1, c2 = st.columns(2)
+    c1.plotly_chart(px.line(df, x="severity", y="reg_rmse", color="Perturbation", markers=True,
+                            title="Regression: RMSE ($) vs severity", labels={"severity": "Severity", "reg_rmse": "RMSE ($)"}),
+                    width="stretch")
+    c2.plotly_chart(px.line(df, x="severity", y="clf_f1_macro", color="Perturbation", markers=True,
+                            title="Classification: macro F1 vs severity", labels={"severity": "Severity", "clf_f1_macro": "F1 (macro)"}),
+                    width="stretch")
+    st.dataframe(df.drop(columns=["Perturbation"]), hide_index=True, width="stretch")
+    st.caption("Limitation: perturbations are synthetic and applied to the test split only; the models were not retrained "
+               "on perturbed data.")
+
+
 def render():
     st.title("⚖️ Model Comparison")
-    tabs = st.tabs(["Regression", "Classification", "Clustering", "Explainability (SHAP)"])
+    tabs = st.tabs(["Regression", "Classification", "Clustering", "Explainability (SHAP)", "Robustness"])
     with tabs[0]:
         _regression_extras()
         _task_tab("reg")
@@ -207,3 +231,5 @@ def render():
         _clustering_tab()
     with tabs[3]:
         _shap_tab()
+    with tabs[4]:
+        _robustness_tab()
