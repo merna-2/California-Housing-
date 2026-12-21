@@ -11,3 +11,6 @@ seaborn>=0.13
 plotly>=5.20
 streamlit>=1.40
 pytest>=8.0
+# only needed to rebuild report/report.pdf
+reportlab>=4.0
+pillow>=10.0

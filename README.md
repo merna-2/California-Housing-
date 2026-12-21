@@ -20,6 +20,8 @@ tests/samples sample CSV inputs for live testing + unit test
 report/       technical report (PDF)
 ```
 
+`notebooks/California_Housing_Full_Project.ipynb` is the whole project in one notebook (Parts 1 to 9: preprocessing, EDA, regression, classification, clustering and PCA, advanced models, robustness, app check). The numbered notebooks 01 to 07 are the same work as separate files.
+
 ## Setup
 ```bash
 python -m venv .venv
@@ -65,3 +67,10 @@ Random seed: 42 everywhere.
 - `median_house_value` is capped at $500,001, so very expensive districts are under-represented.
 - Hierarchical clustering cannot assign new records; only K-Means++ is used for new data.
 - Robustness perturbations are synthetic and applied to the test split only.
+
+## Demo video
+File: [`demo/demo_video.mp4`](demo/demo_video.mp4) (screen recording of the full workflow, about 1.5 minutes).
+Suggested recording script: `report/DEMO_SCRIPT.md`.
+
+## Technical report
+`report/report.pdf` (rebuild with `python report/build_report.py` after filling the team table and adding screenshots to `report/screenshots/`).

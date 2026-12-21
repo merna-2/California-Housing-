@@ -1,2 +1,3 @@
-Place the final technical report here as `report.pdf`
-(cover page with university, faculty, course, project title, and a team table of names, sections and student IDs).
+- `report.pdf`: the technical report (submit this file).
+- `build_report.py`: regenerates it from the real result files. Fill the team table at the top of the script, put screenshots in `screenshots/` (names are listed in the script), then run `python report/build_report.py` from the repository root.
+- `DEMO_SCRIPT.md`: step-by-step script for the demo video.
